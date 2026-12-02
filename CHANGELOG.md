@@ -9,11 +9,13 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ## [2.2.2] - 2026-12-02
 
 ### Security
-- Bumped `http-proxy-middleware` from 2.0.10 to 2.0.12 ([#387](https://github.com/scoutapp/scout_apm_node/pull/387))
 - Bumped `cross-spawn` from 7.0.6 to 7.1.2 ([#388](https://github.com/scoutapp/scout_apm_node/pull/388))
 - Bumped `form-data` from 2.5.5 to 2.5.6 ([#389](https://github.com/scoutapp/scout_apm_node/pull/389))
 - Bumped `follow-redirects` from 1.16.1 to 1.16.3 ([#390](https://github.com/scoutapp/scout_apm_node/pull/390))
 - Bumped `brace-expansion` from 1.1.14 to 1.1.22 ([#391](https://github.com/scoutapp/scout_apm_node/pull/391))
+
+### Changed
+- Bumped dev-only dependency `http-proxy-middleware` from 2.0.10 to 2.0.12 ([#387](https://github.com/scoutapp/scout_apm_node/pull/387))
 
 ## [2.2.1] - 2026-10-20
 
