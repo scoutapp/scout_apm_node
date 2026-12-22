@@ -6,6 +6,15 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [2.2.3] - 2026-12-22
+
+### Security
+- Bumped `http-cache-semantics` from 4.2.0 to 4.3.0 ([#396](https://github.com/scoutapp/scout_apm_node/pull/396))
+- Bumped dev-only dependency `mysql2` from 3.22.3 to 3.25.0 ([#394](https://github.com/scoutapp/scout_apm_node/pull/394))
+
+### Changed
+- Bumped `semver` from 7.8.1 to 7.8.6 ([#395](https://github.com/scoutapp/scout_apm_node/pull/395))
+
 ## [2.2.2] - 2026-12-02
 
 ### Security
